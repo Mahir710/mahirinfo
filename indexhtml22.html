@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhaimin Haq | Web Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Basic Reset */
+        * {margin:0;padding:0;box-sizing:border-box;}
+        body {font-family: 'Roboto', sans-serif; background-color: #0a0a0a; color: #fff; overflow-x:hidden;}
+
+        /* 3D Animated Background */
+        body::before {
+            content:'';
+            position:fixed;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: radial-gradient(circle, rgba(0,0,0,0.8) 0%, rgba(0,0,50,0.9) 100%);
+            z-index:-2;
+        }
+
+        .stars {
+            position:fixed;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: transparent;
+            z-index:-1;
+        }
+
+        .stars div {
+            position:absolute;
+            width:2px; height:2px;
+            background:white;
+            border-radius:50%;
+            animation: twinkle 5s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% {opacity:0.2;}
+            50% {opacity:1;}
+        }
+
+        /* Container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 0;
+        }
+
+        /* Header / Hero */
+        header {
+            text-align:center;
+            padding: 50px 0;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem;
+            color: #00f0ff;
+            text-shadow: 0 0 20px #00f0ff;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        /* 3D Card Section */
+        .card-container {
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:30px;
+            margin: 50px 0;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            width: 300px;
+            height: 400px;
+            border-radius: 20px;
+            perspective: 1000px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: rotateY(15deg) rotateX(10deg) scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align:center;
+        }
+
+        .card-content h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff00ff;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+
+        /* About Section */
+        .about {
+            text-align:center;
+            padding:50px 0;
+        }
+
+        .about h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            color: #00ff99;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 1rem;
+            color: #ddd;
+            max-width: 700px;
+            margin:auto;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #111;
+            padding: 50px 0;
+            text-align:center;
+        }
+
+        .contact h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ffcc00;
+            margin-bottom: 20px;
+        }
+
+        .contact a {
+            color:#00ccff;
+            text-decoration:none;
+            font-size:1.1rem;
+            margin: 0 10px;
+        }
+
+        .footer {
+            text-align:center;
+            padding:20px;
+            color:#555;
+            font-size:0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="stars">
+        <div style="top:10%; left:20%; animation-delay:0s;"></div>
+        <div style="top:50%; left:70%; animation-delay:2s;"></div>
+        <div style="top:80%; left:40%; animation-delay:4s;"></div>
+        <div style="top:30%; left:60%; animation-delay:1s;"></div>
+        <div style="top:60%; left:10%; animation-delay:3s;"></div>
+    </div>
+
+    <header>
+        <h1>Muhaimin Haq</h1>
+        <p>Professional Web Designer | 3D & Interactive Portfolio</p>
+    </header>
+
+    <div class="container">
+        <!-- 3D Cards Section -->
+        <div class="card-container">
+            <div class="card">
+                <div class="card-content">
+                    <h2>About Me</h2>
+                    <p>I am Muhaimin Haq, a passionate web designer with a love for creating modern, interactive, and 3D web experiences.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h2>Skills</h2>
+                    <p>HTML, CSS, JavaScript, React, Three.js, 3D Web Design, UI/UX, Responsive Layouts, Animations.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h2>Projects</h2>
+                    <p>Check my GitHub for amazing interactive projects including 3D portfolios, landing pages, and futuristic web experiences.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="about">
+            <h2>My Vision</h2>
+            <p>I aim to blend creativity and technology to deliver immersive web experiences. My goal is to build websites that are not only visually stunning but also fast, user-friendly, and futuristic.</p>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact">
+            <h2>Get In Touch</h2>
+            <p>
+                <a href="mailto:muhaimin@example.com">Email</a> |
+                <a href="https://github.com/MuhaiminHaq" target="_blank">GitHub</a> |
+                <a href="https://linkedin.com/in/muhaimin" target="_blank">LinkedIn</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Muhaimin Haq. All rights reserved.
+    </div>
+
+</body>
+</html>
